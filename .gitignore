@@ -1,0 +1,6 @@
+.DS_Store
+Archive.zip
+
+# Local overrides / secrets
+config.local.php
+
